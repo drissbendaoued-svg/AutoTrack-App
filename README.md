@@ -17,15 +17,15 @@ AutoTrack هو تطبيق Android لإدارة السيارة ومتابعة أ�
 
 ## الإصدار الحالي
 
-**AutoTrack v1.2.0** — الإصدار الرسمي بالتوقيع الدائم.
+**AutoTrack v1.2.1** — الإصدار الرسمي بالتوقيع الدائم.
 
 ## 📲 تنزيل التطبيق
 
-### [⬇️ تحميل AutoTrack v1.2.0 للأندرويد (APK)](https://github.com/drissbendaoued-svg/AutoTrack-App/releases/latest/download/app-release.apk)
+### [⬇️ تحميل AutoTrack v1.2.1 للأندرويد (APK)](https://github.com/drissbendaoued-svg/AutoTrack-App/releases/latest/download/app-release.apk)
 
 يمكن تثبيت التطبيق مباشرة على أجهزة Android. عند التثبيت لأول مرة من خارج Google Play قد يطلب Android السماح بالتثبيت من هذا المصدر.
 
-[صفحة الإصدار AutoTrack v1.2.0](https://github.com/drissbendaoued-svg/AutoTrack-App/releases/latest)
+[صفحة الإصدار AutoTrack v1.2.1](https://github.com/drissbendaoued-svg/AutoTrack-App/releases/latest)
 
 ## الخصوصية
 
